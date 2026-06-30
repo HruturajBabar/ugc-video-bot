@@ -1,0 +1,7 @@
+node_modules
+.next
+.env
+.env.local
+public/output/*.mp4
+!public/output/.gitkeep
+.DS_Store
